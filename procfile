@@ -1,0 +1,2 @@
+web:gunicorn app --tieout 120--
+workers 1
